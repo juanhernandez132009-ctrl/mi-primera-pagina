@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pagina Personal</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="contenedor">
+    <h1>🚀 Bienvenido a mi página web</h1>
+    <button id="modoOscuro">
+    🌙 Modo oscuro
+</button>
+    <h2>Juan José Hernández Martínez</h2>
+<img src="https://picsum.photos/250" alt="Mi foto">
+ <h3>🎓 Estudiante de grado 10°</h3>
+    <p>
+        Hola, mi nombre es Juan José Hernández Martínez. Estudio en el Colegio Alberto Lleras Camargo.
+        Me gusta el fútbol, los videojuegos y aprender sobre tecnología.
+    </p>
+    <a href="#futbol">⚽ Fútbol</a>
+
+<a href="#videojuegos">🎮 Videojuegos</a>
+
+<a href="#tecnologia">💻 Tecnología</a>
+<h2>🌟 Mis intereses</h2>
+
+<div class="tarjeta">
+    <h3 id="futbol">⚽ Fútbol</h3>
+    <p>Juego como defensa y disfruto mucho este deporte.</p>
+</div>
+
+<div class="tarjeta">
+    <h3 id="videojuegos">🎮 Videojuegos</h3>
+    <p>Me gusta explorar nuevos juegos y disfrutar de buenas historias.</p>
+</div>
+
+<div class="tarjeta">
+    <h3 id="tecnologia">💻 Tecnología</h3>
+    <p>Estoy aprendiendo HTML, CSS y me interesa el mundo de la programación.</p>
+</div>
+<a href="contacto.html" class="boton-contacto">
+    📞 Contáctame
+</a>
+<footer>
+
+    <p>© 2026 Juan José Hernández Martínez</p>
+
+    <p>Desarrollado con HTML y CSS 💙</p>
+
+</footer>
+<script src="script.js"></script>
+<script>
+const boton = document.getElementById("modoOscuro");
+
+boton.onclick = function(){
+
+    document.body.classList.toggle("oscuro");
+
+}
+</script>
+</body>
+</html>
+body{
+    background: linear-gradient(135deg, #b8e0ff, #dff6ff);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+}
+
+h1{
+
+    color:#0a4b78;
+
+    font-size:48px;
+
+    text-shadow:2px 2px 8px rgba(0,0,0,.2);
+
+}
+
+h2{
+    color: #1d6fa5;
+}
+
+p{
+    font-size: 20px;
+    color: #333;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.6;
+}.contenedor{
+    width: 80%;
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}img{
+    width:200px;
+    border-radius:50%;
+    border:5px solid #3fa9f5;
+    margin-top:20px;
+    transition: 0.4s;
+    cursor: pointer;
+}
+    img:hover{
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 0 30px #3fa9f5;
+}
+a{
+
+    display:inline-block;
+
+    margin:15px;
+
+    padding:12px 25px;
+
+    background:linear-gradient(135deg,#3498db,#8e44ad);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:30px;
+
+    transition:0.3s;
+
+    font-size:20px;
+
+}
+
+a:hover{
+
+    background:linear-gradient(135deg,#21618c,#6c3483);
+
+    transform:scale(1.1);
+
+}.tarjeta{
+
+    background:white;
+
+    margin:25px auto;
+
+    padding:20px;
+
+    width:80%;
+
+    border-radius:15px;
+
+    box-shadow:0px 5px 15px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-8px);
+scale(1.03);
+
+    background:#f8fbff;
+}h3{
+
+    color:#555;
+
+    font-size:22px;
+
+}.contenedor{
+
+    transition:0.4s;
+
+}
+
+.contenedor:hover{
+
+    transform:scale(1.01);
+
+    box-shadow:0px 10px 30px rgba(0,0,0,.3);
+
+}.boton-contacto{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 30px;
+    background:#247ba0;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.boton-contacto:hover{
+    background:#5a4fcf;
+    transform:scale(1.05);
+}footer{
+    margin-top:50px;
+    padding:25px;
+    background:#247ba0;
+    color:white;
+    text-align:center;
+    border-radius:20px;
+}.contenedor{
+
+    animation: aparecer 1.5s ease;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}#modoOscuro{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#2c3e50;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+    transition:0.3s;
+    margin-bottom:20px;
+}
+
+#modoOscuro:hover{
+    background:#000;
+}body.oscuro{
+    background: #1b1b1b;
+}
+
+body.oscuro .contenedor{
+    background: #2c2c2c;
+    color: white;
+}
+
+body.oscuro h1,
+body.oscuro h2,
+body.oscuro h3,
+body.oscuro p{
+    color: white;
+}
+
+body.oscuro .tarjeta{
+    background: #3a3a3a;
+    color: white;
+}
+
+body.oscuro footer{
+    color: white;
+}
+const boton = document.getElementById("modoOscuro");
+
+boton.onclick = function(){
+
+    document.body.classList.toggle("oscuro");
+
+}
